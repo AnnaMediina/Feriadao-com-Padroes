@@ -15,7 +15,7 @@ class Subject{
         observadores.remove(observer);
     }
 
-    public void notificaObservadores(Livro livro, String acao){
+    public void notificarObservadores(Livro livro, String acao){
     Iterator it = observadores.iterator();
     while (it.hasNext()) {
       Observer obs= (Observer) it.next();

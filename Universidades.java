@@ -8,10 +8,6 @@ class Universidades implements Observer{
     }
 
     public void update(Livro livro, String acao){
-
-        String nomeLivro = livro.getTitulo();
-        String nomeAutor = livro.getAutor();
-
-        System.out.println("Universidade " + nomeUniversidade + " recebeu a notificação: " + acao + " - " + nomeLivro + " por " + nomeAutor);
+        System.out.println("Universidade " + nomeUniversidade + " recebeu a notificação: " + acao);
     }
 }

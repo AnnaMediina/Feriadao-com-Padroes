@@ -12,8 +12,11 @@ class Biblioteca extends Subject{
     //biblioteca é composta por vários livros
     private List<Livro> livros = new ArrayList<Livro>();
 
+    private SortStrategy strategy;
+
     //construtor privado, para garantir que a classe não possa ser instanciada de fora (singleton)
     private Biblioteca(){
+        this.strategy = new OrdenarTitulo();
     }
 
     public static Biblioteca getInstance(){
@@ -27,21 +30,36 @@ class Biblioteca extends Subject{
 
     public void adicionarLivro(Livro livro){
         livros.add(livro);
+        this.ordenarLivros();
         notificarObservadores(livro, "Livro adicionado");
     }
-
+    
     public void adicionarExemplar(Livro livro, Exemplar exemplar){
         livro.getExemplares().add(exemplar);
         notificarObservadores(livro, "Exemplar adicionado");
     }
-
+    
     public void removerLivro(Livro livro){
         livros.remove(livro);
+        this.ordenarLivros();
         notificarObservadores(livro, "Livro removido");
     }
-
+    
     public void removerExemplar(Livro livro, Exemplar exemplar){
         livro.getExemplares().remove(exemplar);
         notificarObservadores(livro, "Exemplar removido");
+    }
+    
+    // strategy para alterar a forma de ordenação dos livros da biblioteca
+    public void setSortStrategy(SortStrategy strategy){
+        this.strategy = strategy;
+        this.ordenarLivros();
+    }
+    public void ordenarLivros(){
+        strategy.Ordenar(livros);
+    }
+
+    public List<Livro> getLivros() {
+        return livros.;
     }
 }
