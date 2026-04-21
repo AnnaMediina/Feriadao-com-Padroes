@@ -6,7 +6,7 @@ class Main{
         AcessoInterface admin = new UsuarioProxy("Joaquim", "joaquim@ua.pt", "123456789", true);
 
         if(admin.realizarOperacao()) {
-            System.out.println("Operacao permitida");
+            System.out.println("Operação permitida!");
         
             BibliotecaFachada biblioteca = new BibliotecaFachada();
 
@@ -15,7 +15,7 @@ class Main{
             Universidades universidade3 = new Universidades("Universidade Federal do Rio Grande do Sul");
             
             // universidades são criadas e se tornam observadoras da biblioteca
-            UniversidadeAntiga universidadeAntiga = new UniversidadeAntiga("Universidade Antiga de Coimbra");
+            UniversidadeAntiga universidadeAntiga = new UniversidadeAntiga("Universidade Federal do Paraná");
             AdaptadorUniversidade adaptadorUniversidade = new AdaptadorUniversidade(universidadeAntiga);
 
             biblioteca.adicionarObservador(universidade1);
@@ -26,13 +26,13 @@ class Main{
             biblioteca.escolherEstrategia(new OrdenarAnoPublicacao());
 
             biblioteca.adicionar("O Senhor dos Anéis", "J.R.R. Tolkien", "Fantasia", 1954, 1216);
-            biblioteca.adicionarDecorado("1984", "George Orwell", "Distopia", 1949, 328);
+            biblioteca.adicionarDecorado("A culpa é das estrelas", "John Green", "Romance", 2012, 286);
 
             System.out.println("Livros cadastrados: " + biblioteca.listarLivros());
 
         }
         else {
-            System.out.println("Operacao nao permitida");
+            System.out.println("Operação não permitida! Por favor, entre em contato com um admin.");
         }
     }
 }

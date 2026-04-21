@@ -15,6 +15,6 @@ class Decorado extends DecoradorLivros{
     }
 
     public String getTitulo(){
-        return "Titulo: " + super.getTitulo() +  " com decoração";
+        return super.getTitulo() +  " com decoração";
     }
 }

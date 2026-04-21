@@ -30,4 +30,8 @@ class BibliotecaFachada{
     public List<Livro> listarLivros(){
         return biblioteca.getLivros();
     }
+
+    public void remover(Livro livro){
+        biblioteca.removerLivro(livro);
+    }
 }

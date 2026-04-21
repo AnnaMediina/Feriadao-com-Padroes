@@ -8,7 +8,7 @@ class Universidades implements Observer{
     }
 
     public void update(Livro livro, String acao){
-        System.out.println("Universidade " + nomeUniversidade + " recebeu a notificação: " + acao);
+        System.out.println(this.nomeUniversidade + " recebeu a notificação: " + acao);
     }
 }
 
@@ -21,6 +21,6 @@ class UniversidadeAntiga{
     }
 
     public void notificar(Livro livro, String acao){
-        System.out.println("Universidade Antiga " + nomeUniversidade + " recebeu a notificação: " + acao);
+        System.out.println(this.nomeUniversidade + " recebeu a notificação: " + acao);
     }
 }
