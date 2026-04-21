@@ -23,6 +23,10 @@ class BibliotecaFachada{
         biblioteca.addObserver(universidade);
     }
 
+    public void remover(Livro livro){
+        biblioteca.removerLivro(livro);
+    }
+    
     public void escolherEstrategia(SortStrategy estrategia){
         biblioteca.setSortStrategy(estrategia);
     }
