@@ -4,7 +4,6 @@ class LivroFactory{
     
     public Livro Cadastrar(String titulo, String autor, String genero, int anoPublicacao, int quantidadePaginas){
        Livro livro = new Livro(titulo, autor, genero, anoPublicacao, quantidadePaginas);
-       livro.getExemplares().add(new Exemplar(1));
        return livro;
     }
 }

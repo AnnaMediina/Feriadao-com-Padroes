@@ -26,8 +26,7 @@ class Main{
             biblioteca.escolherEstrategia(new OrdenarAnoPublicacao());
 
             biblioteca.adicionar("O Senhor dos Anéis", "J.R.R. Tolkien", "Fantasia", 1954, 1216);
-            biblioteca.adicionar("1984", "George Orwell", "Distopia", 1949, 328);
-
+            biblioteca.adicionarDecorado("1984", "George Orwell", "Distopia", 1949, 328);
 
             System.out.println("Livros cadastrados: " + biblioteca.listarLivros());
 

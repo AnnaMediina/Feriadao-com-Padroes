@@ -34,20 +34,10 @@ class Biblioteca extends Subject{
         notificarObservadores(livro, "Livro adicionado");
     }
     
-    public void adicionarExemplar(Livro livro, Exemplar exemplar){
-        livro.getExemplares().add(exemplar);
-        notificarObservadores(livro, "Exemplar adicionado");
-    }
-    
     public void removerLivro(Livro livro){
         livros.remove(livro);
         this.ordenarLivros();
         notificarObservadores(livro, "Livro removido");
-    }
-    
-    public void removerExemplar(Livro livro, Exemplar exemplar){
-        livro.getExemplares().remove(exemplar);
-        notificarObservadores(livro, "Exemplar removido");
     }
     
     // strategy para alterar a forma de ordenação dos livros da biblioteca

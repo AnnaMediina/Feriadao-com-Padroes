@@ -6,7 +6,6 @@ class Livro{
     private String genero;
     private int anoPublicacao;
     private int quantidadePaginas;
-    private List<Exemplar> exemplares = new ArrayList<Exemplar>();
 
     public Livro(String titulo, String autor, String genero, int anoPublicacao, int quantidadePaginas){
         this.titulo = titulo;
@@ -35,10 +34,6 @@ class Livro{
     public int getQuantidadePaginas(){
         return quantidadePaginas;
     }
-
-    public List<Exemplar> getExemplares(){
-        return exemplares;
-    }
     
     public void setTitulo(String titulo){
         this.titulo = titulo;
@@ -60,34 +55,7 @@ class Livro{
         this.quantidadePaginas = quantidadePaginas;
     }
 
-    public void toString(){
-        return titulo;
-    }
-}
-
-/*A classe exemplar tem todos os atributos necessarios para representar um exemplar */
-class Exemplar{
-    private int codigo;
-    private boolean disponivel;
-
-    public Exemplar(int codigo){
-        this.codigo = codigo;
-        this.disponivel = true;
-    }
-
-    public int getCodigo(){
-        return codigo;
-    }
-
-    public boolean isDisponivel(){
-        return disponivel;
-    }
-
-    public void setCodigo(int codigo){
-        this.codigo = codigo;
-    }
-
-    private void setDisponivel(boolean disponivel){
-        this.disponivel = disponivel;
+    public String toString(){
+        return getTitulo();
     }
 }
