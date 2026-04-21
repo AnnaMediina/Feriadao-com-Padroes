@@ -60,6 +60,9 @@ class Livro{
         this.quantidadePaginas = quantidadePaginas;
     }
 
+    public void toString(){
+        return titulo;
+    }
 }
 
 /*A classe exemplar tem todos os atributos necessarios para representar um exemplar */

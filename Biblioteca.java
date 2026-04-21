@@ -60,6 +60,6 @@ class Biblioteca extends Subject{
     }
 
     public List<Livro> getLivros() {
-        return livros.;
+        return livros;
     }
 }

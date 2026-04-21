@@ -7,7 +7,7 @@ interface AcessoInterface{
 
 class AcaoReal implements AcessoInterface{
     public boolean realizarOperacao(){
-        System.out.println("Operacao Permitida!");
+        // System.out.println("Operacao Permitida!");
         return true;
     }
 }

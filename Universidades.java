@@ -11,3 +11,16 @@ class Universidades implements Observer{
         System.out.println("Universidade " + nomeUniversidade + " recebeu a notificação: " + acao);
     }
 }
+
+class UniversidadeAntiga{
+
+    private String nomeUniversidade;
+
+    public UniversidadeAntiga(String nome){
+        this.nomeUniversidade = nome;
+    }
+
+    public void notificar(Livro livro, String acao){
+        System.out.println("Universidade Antiga " + nomeUniversidade + " recebeu a notificação: " + acao);
+    }
+}
