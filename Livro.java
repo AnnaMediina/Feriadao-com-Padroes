@@ -1,4 +1,4 @@
-/*A classe livro tem todos os atributos necessarios para representar o livro e seus exemplares */
+/*A classe livro tem todos os atributos necessarios para representar os livros */
 
 class Livro{
     private String titulo;

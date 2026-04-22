@@ -1,3 +1,5 @@
+/*A classe decorador adiciona uma informação extra ao livro, sem ter que alterar a classe Livro */
+
 abstract class DecoradorLivros extends Livro{
 
     private Livro livroDecorado;
@@ -14,6 +16,7 @@ class Decorado extends DecoradorLivros{
         super(livro);
     }
 
+    // Sobrescreve o método getTitulo para adicionar a informação de que o livro é decorado
     public String getTitulo(){
         return super.getTitulo() +  " com decoração";
     }

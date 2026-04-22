@@ -1,10 +1,11 @@
-/* */
+/*O Proxy faz as verificações de acesso ao sistema, caso o operador seja admin, ele realiza a operação*/
 
 interface AcessoInterface{
 
     public boolean realizarOperacao();
 }
 
+// ação realizada se o usuário tiver acesso
 class AcaoReal implements AcessoInterface{
     public boolean realizarOperacao(){
         // System.out.println("Operacao Permitida!");

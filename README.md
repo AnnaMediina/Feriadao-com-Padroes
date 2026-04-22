@@ -52,7 +52,7 @@ Este projeto implementa um sistema de gerenciamento de acervo bibliográfico que
 6. As universidades são notificadas automaticamente.
 7. A lista final de livros é exibida.
 
-Exemplo de saída esperada:
+### Exemplo de saída esperada:
 
 Operação permitida!
 Universidade de São Paulo recebeu a notificação: Livro adicionado

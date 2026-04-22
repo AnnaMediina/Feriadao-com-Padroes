@@ -1,3 +1,5 @@
+/*A classe fachada simplifica os métodos da biblioteca, como adicionar ou remover livros e observadores. */
+
 class BibliotecaFachada{
 
     private Biblioteca biblioteca;
@@ -13,9 +15,14 @@ class BibliotecaFachada{
         biblioteca.adicionarLivro(novoLivro);
     }
 
+    // se o usuário quiser decorar o livro, ele pode usar esse método para adicionar um livro decorado, sem precisar se preocupar com a criação do livro e do decorador
     public void adicionarDecorado(String titulo, String autor, String genero, int anoPublicacao, int quantidadePaginas){
         Livro novoLivro = new Decorado(factory.Cadastrar(titulo, autor, genero, anoPublicacao, quantidadePaginas));
         biblioteca.adicionarLivro(novoLivro);
+    }
+
+    public void remover(Livro livro){
+        biblioteca.removerLivro(livro);
     }
 
     // recebe tipo Observer para adicionar tanto Universidades quanto Adaptadores
@@ -31,7 +38,4 @@ class BibliotecaFachada{
         return biblioteca.getLivros();
     }
 
-    public void remover(Livro livro){
-        biblioteca.removerLivro(livro);
-    }
 }

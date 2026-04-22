@@ -12,6 +12,8 @@ class Universidades implements Observer{
     }
 }
 
+/*A classe universidade antiga implementa um método diferente de notificar, já que não usa o Observer, então ela recebe a notificação por conta do adaptador*/
+
 class UniversidadeAntiga{
 
     private String nomeUniversidade;
